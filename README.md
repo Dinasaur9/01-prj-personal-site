@@ -5,8 +5,17 @@ You will use AI to help you brainstorm design ideas, apply web development best 
 
 Launch a Codespace to get started. **Remember to Commit and Push** your project changes to GitHub from Codespaces to prevent losing progress.
 
-## Live website
+## Submission answers
 
-The GitHub Pages site is available at https://gca-classroom.github.io/01-prj-personal-site/.
+### 1. Paste your website's URL here
 
-To publish updates, push the project to GitHub and choose **GitHub Actions** under **Settings > Pages > Build and deployment > Source**. The included workflow will then deploy the site whenever changes are pushed to `main`.
+https://dinasaur9.github.io/01-prj-personal-site/
+
+### 1B. Did you do any of the LevelUps?
+
+Yes.
+
+- Navigation: Added a working menu linking to the About, Skills, Projects, and Contact sections.
+- Icons: Added Font Awesome icons to the navigation and section labels.
+
+To publish updates, push the project to GitHub. Then open **Settings > Pages**, choose **Deploy from a branch**, select the `main` branch and `/ (root)` folder, and click **Save**. Test the URL in a private browser window before submitting it.
